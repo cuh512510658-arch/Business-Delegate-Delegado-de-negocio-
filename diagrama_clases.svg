@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="700" viewBox="0 0 1100 700">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6" fill="none" stroke="#334155" stroke-width="1.4"/></marker></defs>
+<rect width="1100" height="700" fill="#ffffff"/>
+<style>text{font-family:Arial,sans-serif;fill:#172033}.box{fill:#f8fafc;stroke:#334155;stroke-width:2}.head{fill:#dbeafe;stroke:#334155;stroke-width:2}.name{font-size:18px;font-weight:bold}.body{font-size:14px}.note{font-size:14px;fill:#475569}.line{stroke:#334155;stroke-width:2;fill:none;marker-end:url(#arrow)}.dash{stroke-dasharray:7 5}</style>
+<text x="550" y="38" text-anchor="middle" font-size="26" font-weight="bold">Business Delegate – Diagrama de clases</text>
+<g transform="translate(55,115)"><rect class="head" width="220" height="48"/><rect class="box" y="48" width="220" height="115"/><text class="name" x="110" y="30" text-anchor="middle">TiendaRefacciones</text><text class="body" x="12" y="76">- delegado</text><text class="body" x="12" y="101">+ mostrarDisponibilidad()</text><text class="body" x="12" y="126"> </text></g>
+<g transform="translate(410,115)"><rect class="head" width="250" height="48"/><rect class="box" y="48" width="250" height="115"/><text class="name" x="125" y="30" text-anchor="middle">DelegadoInventario</text><text class="body" x="12" y="76">- servicio: ServicioInventario</text><text class="body" x="12" y="101">- obtenerServicio()</text><text class="body" x="12" y="126">+ consultarRefaccion()</text></g>
+<g transform="translate(790,115)"><rect class="head" width="250" height="48"/><rect class="box" y="48" width="250" height="115"/><text class="name" x="125" y="30" text-anchor="middle">ServicioInventario</text><text class="body" x="12" y="82">&lt;&lt;interfaz&gt;&gt;</text><text class="body" x="12" y="112">+ consultarRefaccion()</text></g>
+<g transform="translate(790,405)"><rect class="head" width="250" height="48"/><rect class="box" y="48" width="250" height="90"/><text class="name" x="125" y="30" text-anchor="middle">ServicioInventarioRemoto</text><text class="body" x="12" y="82">+ consultarRefaccion()</text><text class="body" x="12" y="108">- inventario de prueba</text></g>
+<g transform="translate(410,430)"><rect class="head" width="250" height="48"/><rect class="box" y="48" width="250" height="90"/><text class="name" x="125" y="30" text-anchor="middle">Refaccion</text><text class="body" x="12" y="82">codigo, nombre, precio</text><text class="body" x="12" y="108">existencias</text></g>
+<path class="line" d="M275 195 L410 195"/><text class="note" x="340" y="183" text-anchor="middle">usa</text>
+<path class="line" d="M660 195 L790 195"/><text class="note" x="725" y="183" text-anchor="middle">invoca</text>
+<path class="line dash" d="M915 405 L915 280"/><text class="note" x="930" y="350">implementa</text>
+<path class="line" d="M535 278 L535 430"/><text class="note" x="548" y="360">devuelve</text>
+<text class="note" x="55" y="635">Roles: Cliente → Business Delegate → contrato de negocio ← implementación simulada del servicio.</text>
+</svg>
